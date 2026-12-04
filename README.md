@@ -139,7 +139,7 @@
 ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 
 ### 🧠 Core CS
-`Data Structures & Algorithms` · `Operating Systems` · `Computer Networks` · `DBMS` · `AI/ML` · `TCP/IP` · `DNS` · `HTTP/HTTPS`
+`Data Structures & Algorithms` · `Operating Systems` · `Computer Networks` · `DBMS` · `AI/ML` 
 
 ---
 
