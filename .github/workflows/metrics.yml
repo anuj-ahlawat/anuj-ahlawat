@@ -4,8 +4,6 @@ on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
-  push:
-    branches: [main]
 
 permissions:
   contents: write
@@ -14,9 +12,10 @@ jobs:
   github-metrics:
     runs-on: ubuntu-latest
     steps:
-      # 1. Main overview card
+      # 1. Overview card -> metrics-overview.svg
       - name: Overview
         uses: lowlighter/metrics@latest
+        continue-on-error: true
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           user: anuj-ahlawat
@@ -24,12 +23,12 @@ jobs:
           filename: metrics-overview.svg
           base: header, activity, community, repositories, metadata
           config_timezone: Asia/Kolkata
-          plugin_lines: yes
-          plugin_lines_history_limit: 1
+          retries: 3
 
-      # 2. Most used languages
+      # 2. Most used languages -> metrics-languages.svg
       - name: Languages
         uses: lowlighter/metrics@latest
+        continue-on-error: true
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           user: anuj-ahlawat
@@ -41,10 +40,12 @@ jobs:
           plugin_languages_sections: most-used
           plugin_languages_details: bytes-size, percentage
           plugin_languages_limit: 8
+          retries: 3
 
-      # 3. 3D contribution calendar
+      # 3. 3D contribution calendar -> metrics-isocalendar.svg
       - name: Isocalendar
         uses: lowlighter/metrics@latest
+        continue-on-error: true
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           user: anuj-ahlawat
@@ -54,10 +55,12 @@ jobs:
           config_timezone: Asia/Kolkata
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
+          retries: 3
 
-      # 4. Achievements
+      # 4. GitHub achievements -> metrics-achievements.svg
       - name: Achievements
         uses: lowlighter/metrics@latest
+        continue-on-error: true
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           user: anuj-ahlawat
@@ -69,10 +72,12 @@ jobs:
           plugin_achievements_threshold: C
           plugin_achievements_display: compact
           plugin_achievements_limit: 0
+          retries: 3
 
-      # 5. Coding habits
+      # 5. Coding habits -> metrics-habits.svg
       - name: Habits
         uses: lowlighter/metrics@latest
+        continue-on-error: true
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           user: anuj-ahlawat
@@ -84,3 +89,4 @@ jobs:
           plugin_habits_from: 200
           plugin_habits_days: 14
           plugin_habits_charts: yes
+          retries: 3
