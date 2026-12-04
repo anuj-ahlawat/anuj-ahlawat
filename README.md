@@ -204,13 +204,13 @@
 ## 🔐 Security Profiles
 
 <p align="center">
-  <a href="https://tryhackme.com/p/YOUR_USERNAME">
+  <a href="https://tryhackme.com/p/anujahlawat2410">
     <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/>
   </a>
   <a href="https://app.hackthebox.com/profile/YOUR_ID">
     <img src="https://img.shields.io/badge/Hack_The_Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/>
   </a>
-  <a href="https://www.credly.com/users/YOUR_USERNAME">
+  <a href="https://www.credly.com/users/anuj-ahlawat.5eae2dc5/badges/credly">
     <img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white"/>
   </a>
 </p>
