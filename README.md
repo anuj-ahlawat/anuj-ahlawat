@@ -148,31 +148,43 @@
 ### 🔢 Overview
 
 <p align="center">
-  <img src="./metrics-overview.svg" alt="GitHub Overview" width="100%" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anuj-ahlawat&theme=tokyonight" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anuj-ahlawat&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=anuj-ahlawat&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" height="170" />
+  <img src="https://streak-stats.demolab.com/?user=anuj-ahlawat&theme=tokyonight&hide_border=true" height="170" />
 </p>
 
 ### 💻 Most Used Languages
 
 <p align="center">
-  <img src="./metrics-languages.svg" alt="Most Used Languages" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anuj-ahlawat&theme=tokyonight" width="32%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=anuj-ahlawat&theme=tokyonight" width="32%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anuj-ahlawat&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="32%" />
 </p>
 
 ### 🗓️ Contribution Calendar
 
 <p align="center">
-  <img src="./metrics-isocalendar.svg" alt="Contribution Calendar" width="100%" />
+  <img src="https://ghchart.rshah.org/00ff41/anuj-ahlawat" alt="Contribution Calendar" width="100%" />
 </p>
 
-### 🏆 GitHub Achievements
-
 <p align="center">
-  <img src="./metrics-achievements.svg" alt="GitHub Achievements" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anuj-ahlawat&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 </p>
 
-### ⏰ Coding Habits
+### 🏆 Trophies
 
 <p align="center">
-  <img src="./metrics-habits.svg" alt="Coding Habits" width="100%" />
+  <img src="https://github-profile-trophy.vercel.app/?username=anuj-ahlawat&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" />
+</p>
+
+### ⏰ Productive Time
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=anuj-ahlawat&theme=tokyonight&utcOffset=5.5" />
 </p>
 
 ### 📌 Quick Stats
@@ -184,6 +196,8 @@
     <img src="https://img.shields.io/badge/Repositories-View_All-181717?style=for-the-badge&logo=github" />
   </a>
 </p>
+
+---
 
 ---
 
